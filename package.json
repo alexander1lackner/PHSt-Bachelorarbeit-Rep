@@ -1,0 +1,13 @@
+{
+  "name": "asset-pipeline-gallery",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest",
+    "build": "node src/validate.js && node src/build-gallery.js && node src/build-licenses.js"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

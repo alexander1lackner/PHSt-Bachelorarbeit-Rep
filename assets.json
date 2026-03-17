@@ -1,0 +1,32 @@
+[
+  {
+    "id": "icon-mail-01",
+    "title": "Mail Icon",
+    "file": "assets/icon-mail-01.png",
+    "creator": "Example Creator / Pixabay",
+    "sourceUrl": "https://example.com/source/mail-icon",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "notes": "Placeholder 1x1 PNG for teaching."
+  },
+  {
+    "id": "icon-chat-01",
+    "title": "Chat Icon",
+    "file": "assets/icon-chat-01.svg",
+    "creator": "Example Creator / Pexels",
+    "sourceUrl": "https://example.com/source/chat-icon",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "notes": "Simple SVG placeholder."
+  },
+  {
+    "id": "photo-desk-01",
+    "title": "Desk Photo",
+    "file": "assets/photo-desk-01.jpg",
+    "creator": "Example Creator / Unsplash",
+    "sourceUrl": "https://example.com/source/desk-photo",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "notes": "Generated placeholder JPEG."
+  }
+]
